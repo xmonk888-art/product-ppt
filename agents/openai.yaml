@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product PPT"
+  short_description: "根据产品资料撰写介绍和逐页文案，确认框架后制作并验收可编辑演示文稿"
+  default_prompt: "Use $product-ppt to create a controlled editable product presentation with framework approval, a real three-slide preview gate, continuous transparent overlay gradients where needed, and automated QA."
