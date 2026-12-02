@@ -1,12 +1,17 @@
 # Product PPT
 
-[English](README.en.md)
+[English](README.en.md) · [图文详情](docs/README.md) · [安装](#安装) · [三页样稿](docs/README.md#三页实测)
 
-用权威产品资料制作可编辑的 PowerPoint。先锁定型号和来源，再确定逐页文案与口播、三页样稿和交付验收。
+从产品资料出发，制作可审阅、可编辑的 PowerPoint。先确认每页讲什么，再用三页样稿验证视觉和规格版式。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/product-ppt-hero-mobile.jpg">
+  <img src="docs/product-ppt-hero.jpg" alt="Product PPT 封面。右侧为 Braun 闹钟三页样稿中的封面和规格页">
+</picture>
 
 > **最新版 v1.0.0**
 >
-> 首次独立发布。包含产品锁定、逐页框架、三页样稿和全幅场景验收。规格页支持独立的原生渐变、文字和数据。
+> 首次独立发布。包含型号与资料锁定、逐页框架、三页样稿和全幅场景验收。规格页支持独立的原生渐变、文字和数据。
 >
 > [下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) · [完整发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.0)
 
@@ -16,12 +21,8 @@
 
 PowerShell 入口支持 Python 3.10 或更新版本。图片相似度和边带检查需要 Pillow。整套制作使用独立的 `ppt-master` 技能。实际导图需要 PowerPoint 或合适的渲染器。
 
-## 示例
+## 先做哪三页
 
-用 `$product-ppt` 根据产品资料写逐页标题、正文和口播。先审框架，再做封面、使用场景、规格页三页可编辑样稿。
+封面确认第一眼看到的产品。使用页确认图中看得出实际用途。规格页确认数值、单位和标签读得清、可以单独编辑。
 
-## 复核
-
-用全幅背景时，每页使用一张完整场景、一层在产品前归零的原生单色线性渐变，以及独立的文字和数据。包检查可核对结构和页映射，规格数值、单位与标签仍需逐项检查。
-
-[技能入口](SKILL.md) · [工作流](references/workflow.md) · [渐变](references/overlay-gradients.md) · [验收](references/qa.md)
+[看工作流程、实际导图与验收方法](docs/README.md) · [技能入口](SKILL.md) · [工作流命令](references/workflow.md) · [全幅渐变](references/overlay-gradients.md) · [验收规则](references/qa.md)
