@@ -1,6 +1,6 @@
 # Product PPT · 产品演示文稿制作技能
 
-[仓库首页](../README.md) · [English](README.en.md) · [工作流程](#工作流程) · [三页实测](#三页实测)
+[仓库首页](../README.md) · [English](README.en.md) · [安装](#安装与试用) · [工作流程](#工作流程) · [三页实测](#三页实测)
 
 适合产品介绍、发布会、客户提案与既有产品 PPT 修订。用一个流程管理产品型号、事实依据、审批记录和可编辑交付文件。
 
@@ -13,7 +13,19 @@
 
 ## 安装与试用
 
-将安装包中的 `product-ppt` 目录复制到 Codex 项目的 `.agents/skills/`。在该项目中提供商品页、规格表、说明书和可用的产品素材。下面这段可复制到 Codex 对话。
+**复制下面这段到 Codex 对话，即可发起安装。**
+
+```text
+请用 skill-installer 安装 Product PPT v1.0.0。
+安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt。
+如果已有同名技能，请先告诉我现有路径和版本。安装后请确认 Codex 能识别 $product-ppt，并告诉我安装路径和版本。
+```
+
+也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
+
+### 安装后试用
+
+准备商品页、规格表、说明书和可用的产品素材，将下面的试用示例复制到 Codex 对话。
 
 ```text
 用 $product-ppt 做一套可编辑的产品介绍。

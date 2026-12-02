@@ -17,7 +17,17 @@
 
 ## 安装
 
-下载并解压 ZIP，将完整的 `product-ppt` 文件夹复制到 Codex 项目的 `.agents/skills/`。在该项目中调用 `$product-ppt`，并提供商品页、规格表或说明书。
+**复制下面这段到 Codex 对话，即可发起安装。**
+
+```text
+请用 skill-installer 安装 Product PPT v1.0.0。
+安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt。
+如果已有同名技能，请先告诉我现有路径和版本。安装后请确认 Codex 能识别 $product-ppt，并告诉我安装路径和版本。
+```
+
+也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
+
+安装后调用 `$product-ppt`，并提供商品页、规格表或说明书。
 
 PowerShell 入口支持 Python 3.10 或更新版本。图片相似度和边带检查需要 Pillow。整套制作使用独立的 `ppt-master` 技能。实际导图需要 PowerPoint 或合适的渲染器。
 

@@ -17,7 +17,17 @@ Make an editable PowerPoint from product sources. Agree on the story first, then
 
 ## Installation
 
-Download and extract the ZIP. Copy the complete `product-ppt` folder into your Codex project's `.agents/skills/` directory. Invoke `$product-ppt` in that project and provide the product page, spec sheet, or manual.
+**Copy the following into a Codex conversation to install the skill.**
+
+```text
+Please use skill-installer to install Product PPT v1.0.0.
+Use --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt.
+If the skill already exists, report its current path and version first. After installation, confirm Codex recognizes $product-ppt and report the installed path and version.
+```
+
+You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
+
+After installation, invoke `$product-ppt` and provide the product page, spec sheet, or manual.
 
 The PowerShell launcher requires Python 3.10 or later. Image similarity and edge-band checks require Pillow. Full-deck production uses the separate `ppt-master` skill. Slide rendering requires PowerPoint or a suitable renderer.
 

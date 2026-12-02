@@ -1,6 +1,6 @@
 # Product PPT · Product Presentation Skill
 
-[Repository](../README.en.md) · [简体中文](README.md) · [Workflow](#workflow) · [Three-slide case](#three-slide-case)
+[Repository](../README.en.md) · [简体中文](README.md) · [Install](#install-and-try) · [Workflow](#workflow) · [Three-slide case](#three-slide-case)
 
 For product introductions, launch decks, customer proposals, and revisions. Manage the product version, source evidence, approvals, and editable deliverables through one workflow.
 
@@ -13,7 +13,19 @@ For product introductions, launch decks, customer proposals, and revisions. Mana
 
 ## Install and try
 
-Copy the extracted `product-ppt` folder to `.agents/skills/` in your Codex project. Provide the product page, specifications or manual, and available product images. Copy the prompt below into a Codex chat.
+**Copy the following into a Codex conversation to install the skill.**
+
+```text
+Please use skill-installer to install Product PPT v1.0.0.
+Use --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt.
+If the skill already exists, report its current path and version first. After installation, confirm Codex recognizes $product-ppt and report the installed path and version.
+```
+
+You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
+
+### Try it after installation
+
+Prepare the product page, specifications or manual, and available product images. Copy the example below into a Codex conversation.
 
 ```text
 Use $product-ppt to make an editable product presentation.
