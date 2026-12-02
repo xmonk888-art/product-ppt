@@ -1,4 +1,4 @@
-# Product PPT 图文详情
+# Product PPT · 产品演示文稿制作技能
 
 [仓库首页](../README.md) · [English](README.en.md) · [工作流程](#工作流程) · [三页实测](#三页实测)
 

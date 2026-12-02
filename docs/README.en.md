@@ -1,4 +1,4 @@
-# Product PPT illustrated guide
+# Product PPT · Product Presentation Skill
 
 [Repository](../README.en.md) · [简体中文](README.md) · [Workflow](#workflow) · [Three-slide case](#three-slide-case)
 

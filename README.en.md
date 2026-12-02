@@ -1,6 +1,6 @@
 # Product PPT
 
-[简体中文](README.md) · [Illustrated guide](docs/README.en.md) · [Installation](#installation) · [Three-slide case](docs/README.en.md#three-slide-case)
+[简体中文](README.md) · [Skill overview](docs/README.en.md) · [Installation](#installation) · [Three-slide case](docs/README.en.md#three-slide-case)
 
 Make an editable PowerPoint from product sources. Agree on the story first, then use three sample slides to test the visuals and specifications.
 

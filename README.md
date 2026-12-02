@@ -1,6 +1,6 @@
 # Product PPT
 
-[English](README.en.md) · [图文详情](docs/README.md) · [安装](#安装) · [三页样稿](docs/README.md#三页实测)
+[English](README.en.md) · [技能介绍](docs/README.md) · [安装](#安装) · [三页样稿](docs/README.md#三页实测)
 
 从产品资料出发，制作可审阅、可编辑的 PowerPoint。先确认每页讲什么，再用三页样稿验证视觉和规格版式。
 
