@@ -21,8 +21,8 @@
 
 ```text
 请用 skill-installer 安装 Product PPT v1.0.1。
-安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt。
-如果已有同名技能，请先告诉我现有路径和版本。安装后请确认 Codex 能识别 $product-ppt，并告诉我安装路径和版本。
+安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt --method download。
+如果已有同名技能，请先报告现有路径和版本。仓库下载失败时，请改用 v1.0.1 Release 的完整 ZIP。安装后请确认 Codex 能识别 $product-ppt，并报告路径和版本。
 ```
 
 也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。

@@ -21,8 +21,8 @@ Make an editable PowerPoint from product sources. Agree on the story first, then
 
 ```text
 Please use skill-installer to install Product PPT v1.0.1.
-Use --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt.
-If the skill already exists, report its current path and version first. After installation, confirm Codex recognizes $product-ppt and report the installed path and version.
+Use --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt --method download.
+If the skill already exists, report its current path and version first. If repository download fails, use the complete v1.0.1 Release ZIP. Confirm that Codex recognizes $product-ppt and report the installed path and version.
 ```
 
 You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
