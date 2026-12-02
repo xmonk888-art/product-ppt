@@ -5,27 +5,27 @@
 从产品资料出发，制作可审阅、可编辑的 PowerPoint。先确认每页讲什么，再用三页样稿验证视觉和规格版式。
 
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/product-ppt-hero-mobile.jpg">
-  <img src="docs/product-ppt-hero.jpg" alt="Product PPT 封面。右侧为 Braun 闹钟三页样稿中的封面和规格页">
+  <source media="(max-width: 600px)" srcset="docs/art/cover-zh-mobile.png">
+  <img src="docs/art/cover-zh-desktop.png" alt="Product PPT，用产品资料制作可编辑的演示文稿，配图为 Braun 闹钟实测样稿">
 </picture>
 
-> **最新版 v1.0.0**
+> **最新版 · v1.0.1**
 >
-> 首次独立发布。包含型号与资料锁定、逐页框架、三页样稿和全幅场景验收。规格页支持独立的原生渐变、文字和数据。
+> 双语介绍、静态流程图、三页实测样稿和可复制安装话术已随同一版 ZIP 交付。
 >
-> [下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) · [完整发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.0)
+> [下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) · [完整发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1)
 
 ## 安装
 
 **复制下面这段到 Codex 对话，即可发起安装。**
 
 ```text
-请用 skill-installer 安装 Product PPT v1.0.0。
-安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt。
+请用 skill-installer 安装 Product PPT v1.0.1。
+安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt。
 如果已有同名技能，请先告诉我现有路径和版本。安装后请确认 Codex 能识别 $product-ppt，并告诉我安装路径和版本。
 ```
 
-也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
+也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
 
 安装后调用 `$product-ppt`，并提供商品页、规格表或说明书。
 

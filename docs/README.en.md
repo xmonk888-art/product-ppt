@@ -5,23 +5,27 @@
 For product introductions, launch decks, customer proposals, and revisions. Manage the product version, source evidence, approvals, and editable deliverables through one workflow.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="product-ppt-hero-mobile.jpg">
-  <img src="product-ppt-hero.jpg" alt="Product PPT cover showing the Braun slide sample’s cover and specifications.">
+  <source media="(max-width: 600px)" srcset="art/cover-en-mobile.png">
+  <img src="art/cover-en-desktop.png" alt="Product PPT builds editable decks from product sources. The inset shows a tested Braun alarm clock slide.">
 </picture>
 
-> **Skill version v1.0.0** · [Download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) · [Full release notes](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.0)
+> **Latest version · v1.0.1**
+>
+> The standalone ZIP includes the bilingual guide, static workflow diagrams, three PowerPoint sample renders, and copyable installation prompts.
+>
+> [Download the update](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) · [Full release notes](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1)
 
 ## Install and try
 
 **Copy the following into a Codex conversation to install the skill.**
 
 ```text
-Please use skill-installer to install Product PPT v1.0.0.
-Use --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt.
+Please use skill-installer to install Product PPT v1.0.1.
+Use --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt.
 If the skill already exists, report its current path and version first. After installation, confirm Codex recognizes $product-ppt and report the installed path and version.
 ```
 
-You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
+You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
 
 ### Try it after installation
 
@@ -37,16 +41,12 @@ units and labels editable. Deliver the PPTX and exports from it.
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A["Lock the product, audience and sources"] --> B["Draft the slide framework and notes"]
-    B --> C{"Framework approved?"}
-    C -->|Revise| B
-    C -->|Approve| D["Build the cover, use scene and specs"]
-    D --> E{"Sample approved?"}
-    E -->|Revise| D
-    E -->|Approve| F["Finish the PPTX, export and verify every slide"]
-```
+Build the three-slide sample after the framework is approved. Approval of the sample opens full-deck production.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="art/workflow-en-mobile.png">
+  <img src="art/workflow-en-desktop.png" alt="Verify sources and product identity, approve the slide framework, review three sample slides, then deliver an editable PowerPoint and exported slides.">
+</picture>
 
 | Stage | What to review |
 | --- | --- |
@@ -56,7 +56,7 @@ flowchart TD
 
 ## Three-slide case
 
-**Braun BC02XB black travel alarm clock, exported from Microsoft PowerPoint on Windows.** The home, packing, and hotel scenes were generated using two studio product references. Subtle reflections and dial markings can differ from the physical clock. Specifications come from the manufacturer. [Braun model and specifications](https://braun-clocks.com/products/bc02x-braun-classic-analogue-travel-alarm-clock-black)
+**Braun BC02XB black travel alarm clock. These samples were tested for v1.0.0 and exported from Microsoft PowerPoint on Windows.** The home, packing, and hotel scenes were generated using two studio product references. Subtle reflections and dial markings can differ from the physical clock. Specifications come from the manufacturer. [Braun model and specifications](https://braun-clocks.com/products/bc02x-braun-classic-analogue-travel-alarm-clock-black)
 
 ### Cover
 

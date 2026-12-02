@@ -5,27 +5,27 @@
 Make an editable PowerPoint from product sources. Agree on the story first, then use three sample slides to test the visuals and specifications.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/product-ppt-hero-mobile.jpg">
-  <img src="docs/product-ppt-hero.jpg" alt="Product PPT cover showing the Braun slide sample’s cover and specifications.">
+  <source media="(max-width: 600px)" srcset="docs/art/cover-en-mobile.png">
+  <img src="docs/art/cover-en-desktop.png" alt="Product PPT builds editable decks from product sources. The inset shows a tested Braun alarm clock slide.">
 </picture>
 
-> **Latest version v1.0.0**
+> **Latest version · v1.0.1**
 >
-> First standalone release. Includes product and source locks, a slide framework, three-slide samples, and full-bleed scene checks. Specifications support native gradients, text, and data.
+> The standalone ZIP includes the bilingual guide, static workflow diagrams, three PowerPoint sample renders, and copyable installation prompts.
 >
-> [Download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) · [Full release notes](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.0)
+> [Download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) · [Full release notes](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1)
 
 ## Installation
 
 **Copy the following into a Codex conversation to install the skill.**
 
 ```text
-Please use skill-installer to install Product PPT v1.0.0.
-Use --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt.
+Please use skill-installer to install Product PPT v1.0.1.
+Use --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt.
 If the skill already exists, report its current path and version first. After installation, confirm Codex recognizes $product-ppt and report the installed path and version.
 ```
 
-You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
+You can also [download the ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) and place the complete extracted `product-ppt` folder in your Codex project's `.agents/skills/` directory.
 
 After installation, invoke `$product-ppt` and provide the product page, spec sheet, or manual.
 

@@ -5,23 +5,27 @@
 适合产品介绍、发布会、客户提案与既有产品 PPT 修订。用一个流程管理产品型号、事实依据、审批记录和可编辑交付文件。
 
 <picture>
-  <source media="(max-width: 600px)" srcset="product-ppt-hero-mobile.jpg">
-  <img src="product-ppt-hero.jpg" alt="Product PPT 封面。右侧为 Braun 闹钟三页样稿中的封面和规格页">
+  <source media="(max-width: 600px)" srcset="art/cover-zh-mobile.png">
+  <img src="art/cover-zh-desktop.png" alt="Product PPT，用产品资料制作可编辑的演示文稿，配图为 Braun 闹钟实测样稿">
 </picture>
 
-> **技能版本 v1.0.0** · [下载安装包](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip) · [完整发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.0)
+> **最新版 · v1.0.1**
+>
+> 双语介绍、静态流程图、三页实测样稿和可复制安装话术已随同一版 ZIP 交付。
+>
+> [下载新版](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip) · [完整发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1)
 
 ## 安装与试用
 
 **复制下面这段到 Codex 对话，即可发起安装。**
 
 ```text
-请用 skill-installer 安装 Product PPT v1.0.0。
-安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.0 --path . --name product-ppt。
+请用 skill-installer 安装 Product PPT v1.0.1。
+安装参数为 --repo xmonk888-art/product-ppt --ref v1.0.1 --path . --name product-ppt。
 如果已有同名技能，请先告诉我现有路径和版本。安装后请确认 Codex 能识别 $product-ppt，并告诉我安装路径和版本。
 ```
 
-也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.0/product-ppt-v1.0.0.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
+也可[下载 ZIP](https://github.com/xmonk888-art/product-ppt/releases/download/v1.0.1/product-ppt-v1.0.1.zip)，将解压后的完整 `product-ppt` 文件夹放入当前 Codex 项目的 `.agents/skills/`。
 
 ### 安装后试用
 
@@ -36,16 +40,12 @@
 
 ## 工作流程
 
-```mermaid
-flowchart TD
-    A["锁定型号、受众和事实来源"] --> B["撰写逐页框架与口播"]
-    B --> C{"框架确认？"}
-    C -->|待修改| B
-    C -->|确认| D["做封面、使用场景、规格页"]
-    D --> E{"样稿通过？"}
-    E -->|有问题| D
-    E -->|确认| F["完成整套 PPTX，逐页导图与核验"]
-```
+框架确认后制作三页样稿。样稿通过后才进入整套 PPTX 制作。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="art/workflow-zh-mobile.png">
+  <img src="art/workflow-zh-desktop.png" alt="核对资料与型号，确认逐页框架，评审三页样稿，最后交付可编辑 PPTX 与逐页导图。">
+</picture>
 
 | 阶段 | 审阅内容 |
 | --- | --- |
@@ -55,7 +55,7 @@ flowchart TD
 
 ## 三页实测
 
-**Braun BC02XB 黑色旅行闹钟，Windows 上的 PowerPoint 实际导图。** 场景用正面和斜侧两张原厂静物图作外观参考，再生成家中床头、收进行李和旅馆清晨。外壳反光和表盘细刻度可能与实物有细微差异。规格取自原厂资料。 [原厂型号与规格](https://braun-clocks.com/products/bc02x-braun-classic-analogue-travel-alarm-clock-black)
+**Braun BC02XB 黑色旅行闹钟。样稿来自 v1.0.0 发布前的实测，使用 Windows 上的 PowerPoint 实际导图。** 场景用正面和斜侧两张原厂静物图作外观参考，再生成家中床头、收进行李和旅馆清晨。外壳反光和表盘细刻度可能与实物有细微差异。规格取自原厂资料。 [原厂型号与规格](https://braun-clocks.com/products/bc02x-braun-classic-analogue-travel-alarm-clock-black)
 
 ### 封面｜先看到产品
 

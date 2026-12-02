@@ -2,7 +2,7 @@
 name: product-ppt
 description: Build, revise, and quality-control professional product PowerPoint projects with source-truth locks, a mandatory approval of source-backed product introductions, slide copy, and narration, product identity/version control, real three-slide preview approval, editable PPTX production, fused product-environment backgrounds, per-slide background uniqueness, bounded parallel image generation, dependency invalidation, continuation state, and automated QA. Use for product launch decks, customer proposals, solution presentations, existing-deck rewrites, product-version swaps, background-heavy decks, or repeatable PPT production for UAVs, smartphones, medical devices, vehicles, industrial equipment, software, and other products.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Product PPT
